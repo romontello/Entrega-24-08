@@ -1,0 +1,66 @@
+body{
+    background-color: black;
+    background-image: url('https://img.buzzfeed.com/buzzfeed-static/static/2017-05/30/21/enhanced/buzzfeed-prod-fastlane-01/enhanced-14299-1496195086-7.png?output-format=jpg&output-quality=auto');
+    background-size: cover;
+    height: 100vh;
+
+}
+
+#DESCRIPCION{
+    color: beige;
+    margin: 10px;
+}
+
+#Derechos{
+    color:beige;
+    font-size: 20px;
+
+}
+
+#botones{
+    font-size: 25px;
+    padding: 10px 20px;
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-family: 'Segoe UI', Tahoma, sans-serif; /* Fuente moderna */
+}
+#nombres{
+    color:beige;
+    font-size: 20px;
+    font-family: 'Playfair Display', serif;
+    text-align: center;
+    padding: 10px;
+    margin: 10px;
+}
+#Temporadas{
+    color:rgb(0, 0, 0);
+    font-size: 20px;
+    font-family:'Playfair Display', serif;
+
+}
+
+main {
+  display: flex;        /* Pone los hijos en fila */
+  flex-wrap: wrap;      /* Para que bajen a otra línea si no entran */
+  gap: 20px;            /* Espacio entre cada personaje */
+  justify-content: center; /* Centra todo en la página */
+}
+
+.personaje {
+  text-align: center;   /* Centra el nombre debajo de la imagen */
+}
+
+.temporada {
+  font-size: 30px;
+  background-color: rgba(235, 226, 226, 0.6);
+  border-radius: 20px;
+  text-align: center; /* centra el texto bajo cada imagen */
+  height: 55px;
+  width: 150px;
+  margin: 200px;
+  flex-direction: column;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
